@@ -1,0 +1,302 @@
+[
+  {
+    "id": "jamdani_kurti_01",
+    "garment_name": "Jamdani Kurti",
+    "fabric_type": "Handloom Jamdani Cotton",
+    "stretch_percentage": 0,
+    "fabric_physics": "Extremely stiff, zero-drape handloom weave with tight warp-weft interlocking. The supplementary weft motifs create raised texture that adds structural rigidity. Fabric does not yield under tension — it compresses the body rather than conforming to it. Minimal ease of movement unless cut generously.",
+    "sizing_logic": "Jamdani te kono stretch nei — ekdom zero. Bangladeshi body-r chest o waist measurement-er sathe direct match korle kapor tight hobe o uncomfortable lagbe. Especially jader waist-to-chest ratio beshi (pear or apple shape), tader obossoi ek size up newa dorkar. Jodi measurement exactly size boundary-te thake, always go one size up. The stiff weave adds ~1.5–2 inches of perceived tightness compared to a stretch fabric of the same size.",
+    "care_instructions": "Hand wash in cold water with mild detergent. Do NOT machine wash — agitation breaks handloom threads. Dry flat in shade; direct sunlight fades motif dyes. First wash may shrink up to 3–4% in length. Iron on medium heat with damp cloth overlay. No tumble dry.",
+    "size_chart": {
+      "S":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 42 },
+      "M":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 43 },
+      "L":  { "chest_inches": 40, "waist_inches": 34, "length_inches": 44 },
+      "XL": { "chest_inches": 42, "waist_inches": 36, "length_inches": 45 }
+    }
+  },
+  {
+    "id": "panjabi_01",
+    "garment_name": "Panjabi (Cotton Voile)",
+    "fabric_type": "Cotton Voile / Poplin Blend",
+    "stretch_percentage": 5,
+    "fabric_physics": "Lightweight, semi-sheer plain weave with minimal body. Falls straight with very slight drape. The fine thread count gives a smooth finish but almost no give in bias direction. Collar and placket are usually interfaced, adding local stiffness at the chest and shoulder opening.",
+    "sizing_logic": "Cotton voile Panjabi-te 5% stretch ache, but eta mostly bias-cut areas-e. Chest o shoulder area practically zero stretch. Bangladeshi purush-der jonno, especially jader belly or midriff area slightly prominent (common in 30+ age group), exact chest size nele belly area-te pull hobe. Recommend: chest size match korle ek size up newa, waist-er comfortable room rakha. Kurta length hips cover korte hobe — minimum 32 inches hip coverage.",
+    "care_instructions": "Machine wash on gentle cycle, cold water. Mild detergent only. Shrinks 2–3% after first wash — account for this when selecting size. Tumble dry low or line dry. Iron while slightly damp on medium-high heat for crisp finish. White voile may yellow under high-heat iron — always use pressing cloth.",
+    "size_chart": {
+      "S":  { "chest_inches": 38, "waist_inches": 34, "length_inches": 44 },
+      "M":  { "chest_inches": 40, "waist_inches": 36, "length_inches": 45 },
+      "L":  { "chest_inches": 42, "waist_inches": 38, "length_inches": 46 },
+      "XL": { "chest_inches": 44, "waist_inches": 40, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "katan_silk_sharee_01",
+    "garment_name": "Katan Silk Sharee",
+    "fabric_type": "Pure Katan Silk (Rajshahi)",
+    "stretch_percentage": 0,
+    "fabric_physics": "Dense, structured silk with a characteristic dry hand-feel and natural sheen. The tight satin-like weave creates a rigid drape — fabric holds pleats crisply but does not flow loosely. Heavy weight (approximately 600–800 GSM) means the pallu drapes with gravity, not movement. Zero give in any direction.",
+    "sizing_logic": "Katan Silk sharee-r blouse (choli) portion-e kono stretch nei — zero. Eta shob theke important fit area. Bangladeshi women-der jonno, especially jara post-pregnancy body shape-e achen (wider waist, fuller bust), blouse size must be taken from actual bust measurement with 1 inch ease added. Tight Katan blouse breathing-e problem kore o seam tear-er risk ache. Sharee petticoat waist should have 2-inch drawstring allowance. Never size down for aesthetic reasons in Katan.",
+    "care_instructions": "Dry clean only. Water stains Katan silk permanently — even sweat marks can leave tide lines. Store folded in muslin cloth, never plastic. Do NOT hang — weight distorts the weave over time. Mothball alternatives (neem leaves) recommended for storage. Professional dry clean after every 2–3 wears.",
+    "size_chart": {
+      "S":  { "chest_inches": 34, "waist_inches": 28, "length_inches": 15 },
+      "M":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 15 },
+      "L":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 16 },
+      "XL": { "chest_inches": 40, "waist_inches": 34, "length_inches": 16 }
+    }
+  },
+  {
+    "id": "georgette_salwar_kameez_01",
+    "garment_name": "Georgette Salwar Kameez",
+    "fabric_type": "Polyester Georgette",
+    "stretch_percentage": 15,
+    "fabric_physics": "Lightweight, semi-transparent crepe-like fabric with excellent multi-directional drape. The crimped yarn construction gives natural flow and subtle bounce. High drape coefficient means the fabric moves with the body. 15% stretch allows moderate conformity to curves without permanent deformation.",
+    "sizing_logic": "Georgette-e 15% stretch ache, tai standard sizing usually kaje asey. Kিন্তু Bangladeshi F-commerce-e georgette sets often pre-stitched with fixed waist — stretch does not help if the waist panel is cut to exact size. Jodi pre-stitched set hole, exact measurement match koren. Jodi open/salwar drawstring waist hole, exact or even one size down comfortable hobe. Dupatta length should clear the hip by 6 inches — shorter dupattas look proportionally off on taller frames (5'4\" and above).",
+    "care_instructions": "Hand wash preferred; machine wash on delicate cycle acceptable. Cold water only — hot water causes polyester georgette to pill and lose drape. Do NOT wring — roll in towel to remove water. Hang dry on wide hanger to prevent shoulder distortion. Low heat iron or steam iron only; high heat melts synthetic fibres permanently.",
+    "size_chart": {
+      "S":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 44 },
+      "M":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 45 },
+      "L":  { "chest_inches": 40, "waist_inches": 34, "length_inches": 46 },
+      "XL": { "chest_inches": 42, "waist_inches": 36, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "cotton_poplin_kurti_01",
+    "garment_name": "Cotton Poplin Kurti",
+    "fabric_type": "100% Cotton Poplin",
+    "stretch_percentage": 3,
+    "fabric_physics": "Crisp, tightly woven plain weave with characteristic fine rib texture. Medium-weight with good shape retention — holds silhouette rather than conforming to body. Minimal drape; fabric stands slightly away from the body at loose points. The tight weave offers negligible stretch in either warp or weft direction.",
+    "sizing_logic": "Cotton Poplin practically zero stretch (3% is negligible). Eta very common F-commerce kurti fabric. Jara slightly plus size (38+ chest), tader jonne exact size nele armhole area tite hobe — Bangladeshi women-der arm circumference often proportionally wider than Western pattern grading assumes. At minimum, choose size based on the widest measurement (chest OR hip) and do not try to size between two. Post-wash shrinkage of 3–5% means ordering slightly larger is always safer.",
+    "care_instructions": "Machine wash cold, gentle cycle. Tumble dry low or line dry. Will shrink 3–5% in length on first wash — factor this in for petite frames. Iron while damp on medium-high heat; poplin irons beautifully when slightly moist. Avoid fabric softener — it reduces the characteristic crispness of the weave.",
+    "size_chart": {
+      "S":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 40 },
+      "M":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 41 },
+      "L":  { "chest_inches": 40, "waist_inches": 34, "length_inches": 42 },
+      "XL": { "chest_inches": 42, "waist_inches": 36, "length_inches": 43 }
+    }
+  },
+  {
+    "id": "muslin_sharee_01",
+    "garment_name": "Dhaka Muslin Sharee",
+    "fabric_type": "Fine Dhaka Muslin Cotton",
+    "stretch_percentage": 2,
+    "fabric_physics": "Ultra-fine, gossamer-weight plain weave — the finest cotton fabric in the world. Near-zero structural body; fabric drapes in long, liquid folds with extraordinary softness. The extreme fineness (thread count 300+) means the weave is open enough to allow slight bias movement, but the fabric tears rather than stretches under force.",
+    "sizing_logic": "Muslin sharee-te almost kono stretch nei (2% bias only). Ei fabric-e blouse cutting extremely precise howa dorkar — even 0.5 inch difference in bust dart placement creates visible pulling. Bangladeshi boutique customers-er jonno: blouse should always be custom-stitched to actual measurements, never rely on pre-stitched. Ready-made muslin blouses should be sized 1 full size up from usual, as the fabric adds zero comfort room. The sharee itself drapes in 6 yards — no fit issue, but petticoat fit is critical.",
+    "care_instructions": "Hand wash ONLY in lukewarm water. Never machine wash — the ultra-fine threads shred under agitation. Use mild soap or Rin liquid. Dry flat; never hang (weight tears wet muslin). Iron very lightly on lowest cotton setting while damp. Store rolled in muslin cloth, not folded — fold lines become permanent creases in aged muslin.",
+    "size_chart": {
+      "S":  { "chest_inches": 33, "waist_inches": 27, "length_inches": 14 },
+      "M":  { "chest_inches": 35, "waist_inches": 29, "length_inches": 15 },
+      "L":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 15 },
+      "XL": { "chest_inches": 39, "waist_inches": 33, "length_inches": 16 }
+    }
+  },
+  {
+    "id": "half_silk_sharee_01",
+    "garment_name": "Half Silk Sharee (Silk-Cotton)",
+    "fabric_type": "Half Silk (Silk Warp, Cotton Weft)",
+    "stretch_percentage": 4,
+    "fabric_physics": "Medium-weight fabric combining silk's sheen with cotton's breathability. The silk warp gives a subtle lustre while the cotton weft provides body and texture. Drapes smoothly with moderate stiffness — not as fluid as pure georgette, not as rigid as Katan. The hybrid construction creates slight differential tension between warp and weft directions.",
+    "sizing_logic": "Half silk-e 4% stretch ache mainly weft (cotton) direction-e. Practical terms-e, eta negligible. Blouse or kurti body-r sathe fitting exact measurement-e howa uchit. Bangladeshi women jara kurta-style half silk dress pareen, tader hip measurement obossoi check korte hobe — half silk does not ease over hips the way jersey does. If hip is more than 12 inches larger than chest, go up two sizes, not one.",
+    "care_instructions": "Hand wash in cold water with gentle silk wash. Do not soak more than 5 minutes — silk component weakens with prolonged water exposure. Roll in towel, do not wring. Dry in shade; direct sun fades silk lustre within weeks. Iron on silk setting (low heat) with pressing cloth — direct iron contact on silk warp causes irreversible shine marks.",
+    "size_chart": {
+      "S":  { "chest_inches": 34, "waist_inches": 28, "length_inches": 15 },
+      "M":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 15 },
+      "L":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 16 },
+      "XL": { "chest_inches": 40, "waist_inches": 34, "length_inches": 16 }
+    }
+  },
+  {
+    "id": "linen_kurti_01",
+    "garment_name": "Linen Kurti",
+    "fabric_type": "Pure Linen (Flax)",
+    "stretch_percentage": 0,
+    "fabric_physics": "Stiff, textured plain weave with characteristic natural slubs. High tensile strength but zero elasticity — linen cracks under repeated stretching rather than yielding. Fabric relaxes slightly after first few washes as fibres soften, but gains no stretch. Natural crease formation is a structural property, not a defect.",
+    "sizing_logic": "Linen-e kono stretch nei, ebong eta armhole o shoulder area-te most critical. Bangladeshi summer-e linen khub popular (breathable), kintu fit niye buyers often complain. Armhole must be at least 1.5 inches wider than actual arm circumference measurement. Kurti length should be 2 inches longer than preferred — linen does not 'give' when sitting, so a kurti that fits standing will ride up and feel short when seated. Always size up if between sizes.",
+    "care_instructions": "Machine wash cold or hand wash. Tumble dry low — over-drying makes linen brittle. Remove while slightly damp and smooth by hand or iron immediately. Linen wrinkles are natural and expected — not a quality defect. Shrinks 3–5% after first wash. Gets softer and more drapey with each wash over the first 5–6 cycles.",
+    "size_chart": {
+      "S":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 42 },
+      "M":  { "chest_inches": 39, "waist_inches": 33, "length_inches": 43 },
+      "L":  { "chest_inches": 41, "waist_inches": 35, "length_inches": 44 },
+      "XL": { "chest_inches": 43, "waist_inches": 37, "length_inches": 45 }
+    }
+  },
+  {
+    "id": "tant_sharee_01",
+    "garment_name": "Tant Sharee (Bengal Tant)",
+    "fabric_type": "Handloom Tant Cotton",
+    "stretch_percentage": 1,
+    "fabric_physics": "Lightweight handloom cotton with open, airy weave and subtle texture from handspun yarn irregularities. Has very slight drape due to low thread count compared to mill cotton, but the coarser yarn gives it structure. The border (paar) is typically heavier than the body, creating differential weight distribution in the drape.",
+    "sizing_logic": "Tant sharee-r blouse-e almost zero stretch. Eta Bangladeshi daily-wear sharee — buyers often order pre-stitched blouses. Problem: Tant blouses pre-stitched at standard sizes do not accommodate the natural variation in Bangladeshi women's back width, which is often proportionally wider than the bust. Recommend: always order blouse stitched-to-measure. If ready-made, add 1 full size. Tant petticoat should sit at natural waist, 1 inch of ease minimum — tight petticoat causes tant pleats to fall unevenly.",
+    "care_instructions": "Machine wash gentle cycle acceptable — tant is more durable than muslin. Cold water preferred. Line dry; slight stiffness after line drying is normal and desirable for tant's characteristic crisp drape. Starch lightly for traditional look — rice water starch is traditional and ideal. Iron medium-high heat. First wash shrinks 2–3% in width.",
+    "size_chart": {
+      "S":  { "chest_inches": 33, "waist_inches": 27, "length_inches": 14 },
+      "M":  { "chest_inches": 35, "waist_inches": 29, "length_inches": 15 },
+      "L":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 15 },
+      "XL": { "chest_inches": 39, "waist_inches": 33, "length_inches": 16 }
+    }
+  },
+  {
+    "id": "silk_panjabi_01",
+    "garment_name": "Silk Panjabi (Eid Special)",
+    "fabric_type": "Dupioni Silk / Raw Silk Blend",
+    "stretch_percentage": 0,
+    "fabric_physics": "Medium-heavy structured silk with characteristic slub texture from irregular dupioni yarn. High sheen with stiff drape — fabric holds shape independently rather than following body contours. The irregular weave creates natural texture variation. Collar and cuffs are typically interfaced, adding further rigidity at key fit points.",
+    "sizing_logic": "Silk Panjabi — zero stretch, high stakes fit. Eid-er somoy most returns hoye ei garment-e. Bangladeshi purush-der jonno critical point: shoulder seam must sit exactly at shoulder edge — silk Panjabi with dropped shoulder looks ill-fitting and is the #1 complaint. Chest measurement diye size choose korle shoulder issue hoy jodi shoulder width proportionally different. Advise buyers to measure both chest AND shoulder width. Buyers with wide shoulders + narrow chest should go by shoulder measurement and have chest taken in by tailor.",
+    "care_instructions": "Dry clean strongly recommended for silk Panjabi with embroidery or resham work. Plain dupioni can be hand washed very gently in cold water. Never machine wash — dupioni's irregular slubs snag on agitator. Store hanging on wide wooden hanger to preserve shoulder shape. Cedar blocks for moth prevention. Do not steam — dupioni water-spots easily.",
+    "size_chart": {
+      "S":  { "chest_inches": 38, "waist_inches": 34, "length_inches": 44 },
+      "M":  { "chest_inches": 40, "waist_inches": 36, "length_inches": 45 },
+      "L":  { "chest_inches": 42, "waist_inches": 38, "length_inches": 46 },
+      "XL": { "chest_inches": 44, "waist_inches": 40, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "chiffon_dupatta_set_01",
+    "garment_name": "Chiffon Dupatta Salwar Set",
+    "fabric_type": "Polyester Chiffon",
+    "stretch_percentage": 8,
+    "fabric_physics": "Ultra-lightweight, near-transparent fabric with excellent multi-directional drape and gentle flow. The highly twisted yarn creates a subtle gritty texture and natural elasticity of 8% in bias direction. Fabric clings to static-generating synthetics and flows loosely away from natural fibres. Very forgiving of body contour variation due to its high drape coefficient.",
+    "sizing_logic": "Chiffon-e 8% stretch ache, tai eta most forgiving fabrics-er modhye ekta. Kintu pre-stitched chiffon sets-e, especially kurta portion, the stretch is in the fabric but not the cut — if kameez is cut straight (non-princess seam), stretch does not translate to waist shaping. Jader waist 12+ inches smaller than bust (hourglass shape), chiffon kameez will balloon at the waist. Recommend princess-cut chiffon sets for hourglass frames. Standard fit is best for straight/rectangular body types.",
+    "care_instructions": "Hand wash only in cold water. Extremely delicate — machine wash shreds chiffon within 2–3 cycles. Use minimal soap. Do NOT wring — roll gently in towel. Hang dry immediately to prevent permanent crease set. Iron on lowest setting with pressing cloth; direct iron contact melts chiffon threads. Static cling is common — fabric softener in final rinse helps.",
+    "size_chart": {
+      "S":  { "chest_inches": 35, "waist_inches": 29, "length_inches": 44 },
+      "M":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 45 },
+      "L":  { "chest_inches": 39, "waist_inches": 33, "length_inches": 46 },
+      "XL": { "chest_inches": 41, "waist_inches": 35, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "dhakai_jamdani_sharee_01",
+    "garment_name": "Dhakai Jamdani Sharee (GI Tag)",
+    "fabric_type": "Authentic Dhakai Jamdani Cotton",
+    "stretch_percentage": 0,
+    "fabric_physics": "The finest handloom Jamdani — supplementary weft motifs woven directly into the base weave creating a textile of extraordinary cultural value and structural complexity. The dense motif areas are significantly stiffer than the base fabric, creating variable stiffness zones across the 6-yard length. Zero stretch in all directions; fabric resists even diagonal bias movement.",
+    "sizing_logic": "Dhakai Jamdani sharee blouse is high-value, high-risk. Ei sharee-te fabric cutting mistake mane monetary loss + cultural significance loss. Blouse piece always exact measurement — zero tolerance for error. Bangladeshi boutique customers buying Dhakai Jamdani are typically special-occasion buyers; they expect perfect fit. Blouse must be stitched to exact measurements with 0.5 inch ease only (not the standard 1 inch). The heavier motif zones in the pallu and border will pull the draped sharee — ensure petticoat waistband is firm (not elasticated) to hold the weight without slipping.",
+    "care_instructions": "Dry clean only — no exceptions. The supplementary weft threads of Jamdani motifs will fray and loosen with water washing. Store rolled (never folded) in acid-free tissue paper. Never store in plastic — trapped humidity causes mildew on cotton. Air every 3–4 months. Professional conservation storage recommended for heirloom pieces. Do not iron motif areas — press only base fabric from reverse side.",
+    "size_chart": {
+      "S":  { "chest_inches": 33, "waist_inches": 27, "length_inches": 14 },
+      "M":  { "chest_inches": 35, "waist_inches": 29, "length_inches": 15 },
+      "L":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 15 },
+      "XL": { "chest_inches": 39, "waist_inches": 33, "length_inches": 16 }
+    }
+  },
+  {
+    "id": "viscose_kurti_01",
+    "garment_name": "Viscose Rayon Kurti",
+    "fabric_type": "Viscose Rayon",
+    "stretch_percentage": 12,
+    "fabric_physics": "Semi-synthetic fabric with silk-like drape and moderate stretch from the regenerated cellulose fibre structure. Extremely high moisture absorption causes the fabric to temporarily lose 20–30% of its tensile strength when wet. Flows with elegant liquid drape when dry; clings and sags when damp. The high drape coefficient means the garment hangs lower than measured when worn for several hours.",
+    "sizing_logic": "Viscose-e 12% stretch ache, so initial fit seems comfortable. Kintu critical problem: viscose stretch-er sathe permanent distortion hoy — ekbar stretch hole fabric sez size-e return kore na. Bangladeshi garment workers-er kache ei problem khub common. Buyers who choose form-fitting viscose kurtis: size based on RELAXED measurements, not after exhaling. The fabric will bag at the elbows and lower hem after 4–5 hours of wear due to gravity stretch. Recommend slightly structured/A-line cuts in viscose — avoid bodycon viscose cuts for Bangladeshi summer heat (sweat + viscose = permanent sag).",
+    "care_instructions": "Hand wash cold ONLY. Machine wash destroys viscose — fibres swell when wet and agitation causes irreversible distortion. Lay flat to dry — never hang wet viscose (gravity causes permanent lengthening of 2–4 inches). Do NOT wring or twist. Iron on low-medium heat while damp. Viscose shrinks 5–8% after first wash — size up accordingly or pre-wash before wearing.",
+    "size_chart": {
+      "S":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 42 },
+      "M":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 43 },
+      "L":  { "chest_inches": 40, "waist_inches": 34, "length_inches": 44 },
+      "XL": { "chest_inches": 42, "waist_inches": 36, "length_inches": 45 }
+    }
+  },
+  {
+    "id": "khadi_panjabi_01",
+    "garment_name": "Khadi Panjabi",
+    "fabric_type": "Handspun Khadi Cotton",
+    "stretch_percentage": 2,
+    "fabric_physics": "Coarse, textured handspun and handwoven cotton with deliberate irregularity in yarn thickness. High structural rigidity due to the thick, uneven yarn. Fabric does not drape — it holds shape with stiff, slightly rough texture. The natural irregularities mean two 'identical' pieces will have slightly different hand-feel and weight. Minimal bias movement.",
+    "sizing_logic": "Khadi practically zero stretch. Eta Bangladeshi purush-der jonno one of the most difficult fabrics to size remotely. The coarse texture means any tightness is immediately uncomfortable — khadi does not ease into the body the way soft cotton does. Shoulder and chest must have minimum 2 inches ease (not the usual 1 inch). Buyers with muscular builds (wider at shoulder, tapering to waist) should go 1 size up from chest measurement and have waist tailored in. Never recommend exact-fit khadi — the texture makes tightness physically irritating.",
+    "care_instructions": "Hand wash preferred in cold water with minimal soap. Machine wash acceptable on delicate cold — khadi is durable. Line dry only; tumble dry causes excessive shrinkage (up to 8%). Iron on high heat — khadi requires firm pressing to smooth irregular texture. Khadi gets significantly softer and more comfortable after 10+ washes. New khadi will feel stiff; buyers should be informed this is normal and desirable.",
+    "size_chart": {
+      "S":  { "chest_inches": 39, "waist_inches": 35, "length_inches": 44 },
+      "M":  { "chest_inches": 41, "waist_inches": 37, "length_inches": 45 },
+      "L":  { "chest_inches": 43, "waist_inches": 39, "length_inches": 46 },
+      "XL": { "chest_inches": 45, "waist_inches": 41, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "baluchari_sharee_01",
+    "garment_name": "Baluchari Silk Sharee",
+    "fabric_type": "Mulberry Silk (Baluchari Weave)",
+    "stretch_percentage": 0,
+    "fabric_physics": "Heavy, opulent mulberry silk with intricate narrative motifs woven in the pallu using the supplementary weft technique. The heavily woven pallu (end piece) weighs significantly more than the body — creates an uneven weight distribution that affects how the sharee drapes. The tight silk weave is rigid with zero stretch; the fabric creases sharply along fold lines.",
+    "sizing_logic": "Baluchari blouse — zero stretch, very heavy fabric. This is a premium festive sharee and blouse fit determines the entire look. Bangladeshi women wearing Baluchari typically for Puja, weddings, or cultural events: exact blouse measurement is mandatory. The heavy pallu requires the blouse to be especially secure at the shoulder seam — standard seam allowance of 0.5 inch is insufficient; use at least 1 inch seam allowance at shoulder. Buyers with sloping shoulders (very common in Bangladeshi women) need shoulder pads or princess seam shaping in the blouse to support the pallu weight without the blouse slipping forward.",
+    "care_instructions": "Dry clean only. Baluchari motifs are woven silk threads — water causes the supplementary weft to shrink at a different rate than the base, permanently distorting the motifs. Store rolled in silk muslin, never folded. The heavy pallu should be rolled separately to prevent permanent crease marks on the motif weave. Do not hang for storage — the weight causes silk warp threads to stretch over time.",
+    "size_chart": {
+      "S":  { "chest_inches": 34, "waist_inches": 28, "length_inches": 14 },
+      "M":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 15 },
+      "L":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 15 },
+      "XL": { "chest_inches": 40, "waist_inches": 34, "length_inches": 16 }
+    }
+  },
+  {
+    "id": "cotton_lawn_anarkali_01",
+    "garment_name": "Cotton Lawn Anarkali",
+    "fabric_type": "Cotton Lawn (Fine Combed Cotton)",
+    "stretch_percentage": 4,
+    "fabric_physics": "Ultra-fine, smooth, crisp cotton with a silky hand-feel due to the combed yarn construction. Lightweight with moderate structure — holds the flared Anarkali silhouette well while remaining breathable. Slight sheen from the smooth yarn surface. 4% stretch appears in bias-cut panels only; straight-grain panels have zero give.",
+    "sizing_logic": "Cotton Lawn Anarkali-r fit most important point holo bust o shoulder — niche Anarkali flare automatically accommodates the lower body. Bangladeshi women jara Anarkali pareen, tader common issue: the bust seam sitting too low (creating a droopy, ill-fitted look) when ordering by waist size. Always size by BUST measurement for Anarkali silhouette, not waist. The flared skirt portion has enough volume for all waist/hip sizes within the bust size range. Tall buyers (5'5\"+) should request length +2 inches for proportionate hem.",
+    "care_instructions": "Machine wash cold, gentle cycle — cotton lawn is more durable than it looks. Line dry or tumble dry low. Do NOT over-dry — cotton lawn becomes slightly rough when over-dried. Iron on medium-high heat while lightly damp for best results; fully dry lawn is difficult to iron smooth. May shrink 2–3% in length on first wash. The fine weave can pucker at seams under high-heat iron — always iron with pressing cloth on embroidered or printed areas.",
+    "size_chart": {
+      "S":  { "chest_inches": 35, "waist_inches": 29, "length_inches": 52 },
+      "M":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 54 },
+      "L":  { "chest_inches": 39, "waist_inches": 33, "length_inches": 56 },
+      "XL": { "chest_inches": 41, "waist_inches": 35, "length_inches": 58 }
+    }
+  },
+  {
+    "id": "net_embroidery_kurti_01",
+    "garment_name": "Net Embroidery Kurti",
+    "fabric_type": "Polyester Net with Resham Embroidery",
+    "stretch_percentage": 10,
+    "fabric_physics": "Open hexagonal mesh structure with significant multi-directional stretch in the base net. However, the embroidery (resham threadwork, zari, or sequin work) creates rigid zones that DO NOT stretch — creating a patchwork of elastic and inelastic regions across the garment. The stiffer the embroidery coverage, the more the net's natural stretch is neutralised.",
+    "sizing_logic": "Net kurti-te base fabric-e stretch ache, kintu embroidery thakle that area stretch kore na. Heavily embroidered net kurtis (70%+ embroidery coverage) behave like zero-stretch fabric in practice. Buyers should be asked: embroidery coverage percentage. For heavy embroidery: treat as zero stretch and size up one. For light embroidery (border only): the 10% stretch of the base net applies and standard sizing is fine. Net kurtis almost always worn over an inner slip — the slip fit is the actual body-contact fit. Ensure inner slip size matches the buyer, not the outer net size.",
+    "care_instructions": "Hand wash only in cold water — machine wash snags the net mesh on drum holes. Use mesh laundry bag if machine washing is unavoidable. Do NOT wring — net loses shape permanently when twisted. Lay flat to dry. Do NOT iron net directly — heat melts polyester net fibres in seconds. Steam iron from 6 inches distance only. Store folded (not rolled) — rolling causes the embroidery threads to leave impression marks on the net.",
+    "size_chart": {
+      "S":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 44 },
+      "M":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 45 },
+      "L":  { "chest_inches": 40, "waist_inches": 34, "length_inches": 46 },
+      "XL": { "chest_inches": 42, "waist_inches": 36, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "tussar_silk_kurti_01",
+    "garment_name": "Tussar Silk Kurti",
+    "fabric_type": "Tussar (Kosa) Silk",
+    "stretch_percentage": 0,
+    "fabric_physics": "Natural wild silk with a distinctive textured, matte surface and characteristic honey-gold undertone. Heavier and coarser than mulberry silk; the irregular tasar cocoon yarn creates natural slubs. Moderate drape — not as fluid as georgette, not as stiff as Katan. The natural irregularities mean the fabric drapes with organic, asymmetric folds rather than crisp lines. Zero stretch.",
+    "sizing_logic": "Tussar silk — zero stretch, premium fabric. Bangladeshi buyers often choose Tussar for semi-formal occasions. The textured surface hides minor fit issues better than smooth silk, but armhole fit is still critical. Tussar kurtis often cut with kantha or block print embellishment — ensure embellished areas do not fall on high-movement zones (underarm, elbow) as the thick embroidery threads abrade against skin. Standard sizing applies but shoulder width measurement is especially important — Tussar's weight at the shoulder means a dropped shoulder looks sloppy rather than relaxed.",
+    "care_instructions": "Hand wash in cold water with silk-specific detergent. Do NOT soak — tussar's protein fibres weaken with prolonged water exposure. Roll in towel to remove water; dry flat in shade. The matte surface is sensitive to friction — never scrub. Iron on silk setting (cool) with pressing cloth; tussar's textured surface can scorch easily. The natural honey tone may shift slightly after first wash — this is normal and not a defect.",
+    "size_chart": {
+      "S":  { "chest_inches": 36, "waist_inches": 30, "length_inches": 42 },
+      "M":  { "chest_inches": 38, "waist_inches": 32, "length_inches": 43 },
+      "L":  { "chest_inches": 40, "waist_inches": 34, "length_inches": 44 },
+      "XL": { "chest_inches": 42, "waist_inches": 36, "length_inches": 45 }
+    }
+  },
+  {
+    "id": "fleece_shawl_set_01",
+    "garment_name": "Woollen Fleece Shawl Set (Winter)",
+    "fabric_type": "Acrylic-Wool Fleece Blend (60/40)",
+    "stretch_percentage": 20,
+    "fabric_physics": "Thick, plush pile fabric with high loft and excellent insulating properties. The 60/40 acrylic-wool blend provides warmth of wool with the stretch recovery of acrylic. Pile direction affects drape — fabric hangs smoothly in pile direction, slightly catches in reverse. 20% stretch in both directions; fabric recovers shape well after stretching due to acrylic content.",
+    "sizing_logic": "Fleece set-e 20% stretch ache, tai sizing forgiving. Kintu Bangladeshi winter-e (November–January) buyers often layer under fleece — actual fit should accommodate a thin inner layer. Order one size up if buyer plans to layer. The pile thickness (loft) adds 0.5–1 inch of visual bulk — buyers who are size-conscious should note this is optical, not structural. Jader slim frame ache, M over S usually looks more proportionate due to the bulk of the pile. Shawl one-size-fits-all by nature; kameez sizing by chest is standard.",
+    "care_instructions": "Machine wash cold, gentle cycle. Use fleece-specific detergent or mild liquid detergent — avoid powder detergent (leaves residue in pile). Tumble dry low — high heat causes acrylic fibres to melt and pill permanently. Do NOT iron — heat destroys the pile loft irreversibly. Anti-pilling wash bag recommended to reduce friction. Store folded; hanging causes the heavy fleece to stretch the shoulder seams over time.",
+    "size_chart": {
+      "S":  { "chest_inches": 38, "waist_inches": 34, "length_inches": 44 },
+      "M":  { "chest_inches": 40, "waist_inches": 36, "length_inches": 45 },
+      "L":  { "chest_inches": 42, "waist_inches": 38, "length_inches": 46 },
+      "XL": { "chest_inches": 44, "waist_inches": 40, "length_inches": 47 }
+    }
+  },
+  {
+    "id": "block_print_cotton_sharee_01",
+    "garment_name": "Block Print Cotton Sharee",
+    "fabric_type": "Mill Cotton with Hand Block Print",
+    "stretch_percentage": 3,
+    "fabric_physics": "Medium-weight plain-weave mill cotton as the base, with hand-applied block printing using natural or reactive dyes. The print layers add a very slight stiffness to the printed areas due to dye binder content — heavily printed sharees feel slightly stiffer than lightly printed ones. Drape is soft-to-moderate. 3% stretch is negligible for practical purposes.",
+    "sizing_logic": "Block print cotton sharee practically zero stretch. Blouse piece from this sharee is regular cotton — standard fitting rules apply. Key issue for Bangladeshi boutique buyers: block print shrinkage. First wash causes the dye binder to soften, and the base cotton to shrink 3–5% in width. A blouse stitched exact to measurement before washing will become tight after the buyer washes it. Critical recommendation: always wash the blouse piece BEFORE stitching, or add 2 inches shrinkage allowance in the pattern. This single instruction eliminates 60%+ of block print blouse returns.",
+    "care_instructions": "First wash SEPARATELY in cold water — block print dyes bleed heavily on first wash and will stain other garments. Wash inside-out to protect printed surface. Machine wash gentle cold after first wash. Line dry in shade — direct sun fades natural dyes within 5–10 washes. Iron on the reverse (non-printed) side only; ironing the print side can crack the dye binder and cause print flaking. Will shrink 3–5% width and 2–3% length on first wash.",
+    "size_chart": {
+      "S":  { "chest_inches": 33, "waist_inches": 27, "length_inches": 14 },
+      "M":  { "chest_inches": 35, "waist_inches": 29, "length_inches": 15 },
+      "L":  { "chest_inches": 37, "waist_inches": 31, "length_inches": 15 },
+      "XL": { "chest_inches": 39, "waist_inches": 33, "length_inches": 16 }
+    }
+  }
+]

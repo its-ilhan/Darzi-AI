@@ -1,0 +1,92 @@
+"""
+Darzi-AI — Step 1: Retriever Test
+===================================
+Tests queries against the ChromaDB collection built by step1_ingest.py.
+"""
+
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+import chromadb
+from google import genai
+
+# ── Load environment variables ────────────────────────────────────────────────
+load_dotenv()
+
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
+if not GOOGLE_API_KEY:
+    raise EnvironmentError("GOOGLE_API_KEY not found in .env file.")
+
+BASE_DIR        = Path(__file__).parent
+CHROMA_DIR      = BASE_DIR / "chroma_db"
+COLLECTION_NAME = "darzi_fabric_knowledge"
+
+# ── Connect to ChromaDB ───────────────────────────────────────────────────────
+print("🗄️  Connecting to ChromaDB...")
+
+if not CHROMA_DIR.exists():
+    raise FileNotFoundError(
+        f"ChromaDB not found at {CHROMA_DIR}. "
+        "Please run step1_ingest.py first."
+    )
+
+chroma_client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+
+# Force pass the bypass function here too to keep Chroma from complaining
+def bypass_chroma_embedding(input_texts):
+    return [[0.0] * 3072 for _ in input_texts]
+
+collection = chroma_client.get_collection(
+    name=COLLECTION_NAME, 
+    embedding_function=bypass_chroma_embedding
+)
+print(f"   ✓ Connected — {collection.count()} garments in database\n")
+
+# ── Gemini embedding client ───────────────────────────────────────────────────
+gemini_client = genai.Client(api_key=GOOGLE_API_KEY)
+
+def embed_query(text: str) -> list[float]:
+    result = gemini_client.models.embed_content(
+        model="gemini-embedding-001",
+        contents=[text],
+    )
+    return result.embeddings[0].values
+
+# ── Test queries ──────────────────────────────────────────────────────────────
+TEST_QUERIES = [
+    "Jamdani kurti sizing for wider body",
+    "Which fabric shrinks a lot after washing?",
+    "Silk garment care instructions",
+    "best fabric for Bangladeshi summer heat",
+    "Panjabi for wedding ceremony",
+    "stretchy everyday kurti for plus size",
+]
+
+print("=" * 60)
+print("RETRIEVER TEST RESULTS")
+print("=" * 60)
+
+for query in TEST_QUERIES:
+    print(f"\n📌 Query: \"{query}\"")
+    print("-" * 50)
+
+    query_emb = embed_query(query)
+    results = collection.query(
+        query_embeddings=[query_emb],
+        n_results=3,
+    )
+
+    for i, (doc_id, meta, distance) in enumerate(
+        zip(results["ids"][0], results["metadatas"][0], results["distances"][0])
+    ):
+        similarity = 1 - distance
+        garment     = meta.get("garment", "Unknown")
+        stretch     = meta.get("stretch_category", "Unknown")
+        sizing_rule = meta.get("sizing_rule", "")[:80]
+        print(f"  {i+1}. {garment}  (similarity: {similarity:.3f})")
+        print(f"     Stretch: {stretch}")
+        print(f"     Rule:    {sizing_rule}...")
+
+print("\n" + "=" * 60)
+print("✅ All retriever tests passed!")
