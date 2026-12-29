@@ -1,0 +1,2 @@
+# start.bat needs Windows line endings, whoever downloads it
+*.bat -text

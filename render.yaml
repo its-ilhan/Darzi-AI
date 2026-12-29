@@ -1,0 +1,29 @@
+# Puts the demo shop online for free: https://render.com (New > Blueprint, then choose this repository)
+services:
+  - type: web
+    runtime: python
+    name: darzi-ai
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /api/shop/info
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: HOST
+        value: 0.0.0.0
+      - key: BEHIND_PROXY
+        value: "on"
+      - key: STUDIO_PASSWORD      # Render asks for these two. At least 10 characters
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: PROVIDER             # gemini once billing is on at Google
+        value: mock
+      - key: PAID_PICTURES_PER_DAY
+        value: "10"
+      - key: CHAT_MESSAGES_PER_DAY
+        value: "200"
+      - key: KEEP_PHOTOS_DAYS
+        value: "1"

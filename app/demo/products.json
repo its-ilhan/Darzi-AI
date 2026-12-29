@@ -1,0 +1,544 @@
+[
+ {
+  "photo": "maroon-silk-panjabi",
+  "name": "Maroon Silk Panjabi",
+  "collection": "Panjabi",
+  "category": "tops",
+  "photo_type": "model",
+  "price": 2450,
+  "garment_type": "silk_panjabi",
+  "size_chart": null,
+  "description": "Deep maroon with a fine woven pattern and a trimmed collar. Made for Eid evenings.",
+  "credit": {
+   "source": "Eid Punjabi 01.jpg",
+   "author": "S.M.M.Musabbir Uddin",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Eid_Punjabi_01.jpg"
+  }
+ },
+ {
+  "photo": "red-embroidered-kurti",
+  "name": "Red Embroidered Kurti",
+  "collection": "Kurti",
+  "category": "tops",
+  "photo_type": "model",
+  "price": 1350,
+  "garment_type": "cotton_poplin_kurti",
+  "size_chart": null,
+  "description": "Bright red cotton with white paisley embroidery at the neck.",
+  "credit": {
+   "source": "Shalwar kameez (1710606).jpg",
+   "author": "AddictionBazaar",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Shalwar_kameez_(1710606).jpg"
+  }
+ },
+ {
+  "photo": "red-gold-sharee",
+  "name": "Red and Gold Sharee",
+  "collection": "Sharee",
+  "category": "one-pieces",
+  "photo_type": "model",
+  "price": 5200,
+  "garment_type": "katan_silk_sharee",
+  "size_chart": null,
+  "description": "Red silk with gold medallions and a dark embroidered border.",
+  "credit": {
+   "source": "Sari on mannequin for demo.jpg",
+   "author": "Suyash.dwivedi",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sari_on_mannequin_for_demo.jpg"
+  }
+ },
+ {
+  "photo": "navy-hoodie",
+  "name": "Navy Hoodie",
+  "collection": "Hoodies",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1450,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36
+   },
+   "M": {
+    "chest": 39
+   },
+   "L": {
+    "chest": 42
+   },
+   "XL": {
+    "chest": 45
+   },
+   "XXL": {
+    "chest": 48
+   }
+  },
+  "description": "Plain navy hoodie with a front pocket.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "gold-embroidered-panjabi",
+  "name": "Gold Embroidered Panjabi",
+  "collection": "Panjabi",
+  "category": "tops",
+  "photo_type": "model",
+  "price": 3200,
+  "garment_type": "silk_panjabi",
+  "size_chart": null,
+  "description": "Golden silk with heavy embroidery down the front. A good choice for a holud or a wedding.",
+  "credit": {
+   "source": "Eid Punjabi 01.jpg",
+   "author": "S.M.M.Musabbir Uddin",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Eid_Punjabi_01.jpg"
+  }
+ },
+ {
+  "photo": "green-embroidered-kurti",
+  "name": "Green Embroidered Kurti",
+  "collection": "Kurti",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1290,
+  "garment_type": "cotton_poplin_kurti",
+  "size_chart": null,
+  "description": "Forest green with orange flower embroidery and short sleeves.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "red-check-shirt",
+  "name": "Red Check Shirt",
+  "collection": "Shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1150,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36,
+    "waist": 30
+   },
+   "M": {
+    "chest": 39,
+    "waist": 33
+   },
+   "L": {
+    "chest": 42,
+    "waist": 36
+   },
+   "XL": {
+    "chest": 45,
+    "waist": 39
+   },
+   "XXL": {
+    "chest": 48,
+    "waist": 42
+   }
+  },
+  "description": "Red and black checks with denim pockets and shoulders.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "navy-gold-lehenga",
+  "name": "Navy and Gold Lehenga",
+  "collection": "Lehenga",
+  "category": "one-pieces",
+  "photo_type": "model",
+  "price": 7800,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 34,
+    "waist": 28
+   },
+   "M": {
+    "chest": 36,
+    "waist": 30
+   },
+   "L": {
+    "chest": 38,
+    "waist": 32
+   },
+   "XL": {
+    "chest": 41,
+    "waist": 35
+   }
+  },
+  "description": "Navy skirt with gold motifs, a mustard blouse and a sheer dupatta.",
+  "credit": {
+   "source": "Ethnic wear for women Blue Lehenga.png",
+   "author": "kanchanfashion.com",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ethnic_wear_for_women_Blue_Lehenga.png"
+  }
+ },
+ {
+  "photo": "sky-blue-t-shirt",
+  "name": "Sky Blue T-shirt",
+  "collection": "T-shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 450,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36
+   },
+   "M": {
+    "chest": 39
+   },
+   "L": {
+    "chest": 42
+   },
+   "XL": {
+    "chest": 45
+   },
+   "XXL": {
+    "chest": 48
+   }
+  },
+  "description": "Soft plain cotton t-shirt in sky blue.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "pink-silk-sharee",
+  "name": "Pink Silk Sharee",
+  "collection": "Sharee",
+  "category": "one-pieces",
+  "photo_type": "model",
+  "price": 4600,
+  "garment_type": "half_silk_sharee",
+  "size_chart": null,
+  "description": "Rose pink with small silver motifs and a silver border.",
+  "credit": {
+   "source": "A indian lady doll wearing saree.jpg",
+   "author": "Parvathisri",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:A_indian_lady_doll_wearing_saree.jpg"
+  }
+ },
+ {
+  "photo": "teal-shirt",
+  "name": "Teal Shirt",
+  "collection": "Shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1250,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 34,
+    "waist": 28
+   },
+   "M": {
+    "chest": 36,
+    "waist": 30
+   },
+   "L": {
+    "chest": 38,
+    "waist": 32
+   },
+   "XL": {
+    "chest": 41,
+    "waist": 35
+   }
+  },
+  "description": "Loose teal shirt with cap sleeves and a chest pocket.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "yellow-embroidered-kurti",
+  "name": "Yellow Embroidered Kurti",
+  "collection": "Kurti",
+  "category": "tops",
+  "photo_type": "model",
+  "price": 1350,
+  "garment_type": "cotton_poplin_kurti",
+  "size_chart": null,
+  "description": "Sunny yellow cotton with green paisley embroidery.",
+  "credit": {
+   "source": "Shalwar kameez (1710604).jpg",
+   "author": "AddictionBazaar",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Shalwar_kameez_(1710604).jpg"
+  }
+ },
+ {
+  "photo": "purple-hoodie",
+  "name": "Purple Hoodie",
+  "collection": "Hoodies",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1550,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36
+   },
+   "M": {
+    "chest": 39
+   },
+   "L": {
+    "chest": 42
+   },
+   "XL": {
+    "chest": 45
+   },
+   "XXL": {
+    "chest": 48
+   }
+  },
+  "description": "Purple hoodie with white cords and a front pocket.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "navy-satin-shirt",
+  "name": "Navy Satin Shirt",
+  "collection": "Shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1650,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 34,
+    "waist": 28
+   },
+   "M": {
+    "chest": 36,
+    "waist": 30
+   },
+   "L": {
+    "chest": 38,
+    "waist": 32
+   },
+   "XL": {
+    "chest": 41,
+    "waist": 35
+   }
+  },
+  "description": "Shiny navy satin with full sleeves and wide cuffs.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "orange-t-shirt",
+  "name": "Orange T-shirt",
+  "collection": "T-shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 450,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36
+   },
+   "M": {
+    "chest": 39
+   },
+   "L": {
+    "chest": 42
+   },
+   "XL": {
+    "chest": 45
+   },
+   "XXL": {
+    "chest": 48
+   }
+  },
+  "description": "Plain burnt orange cotton t-shirt.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "dusty-pink-tunic",
+  "name": "Dusty Pink Tunic",
+  "collection": "Kurti",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1490,
+  "garment_type": "viscose_kurti",
+  "size_chart": null,
+  "description": "Long dusty pink tunic with full sleeves and a curved hem.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "maroon-polo-shirt",
+  "name": "Maroon Polo Shirt",
+  "collection": "T-shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 850,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36
+   },
+   "M": {
+    "chest": 39
+   },
+   "L": {
+    "chest": 42
+   },
+   "XL": {
+    "chest": 45
+   },
+   "XXL": {
+    "chest": 48
+   }
+  },
+  "description": "Maroon polo with white trim on the collar and sleeves.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "blue-maxi-dress",
+  "name": "Blue Tiered Maxi Dress",
+  "collection": "Dresses",
+  "category": "one-pieces",
+  "photo_type": "flat-lay",
+  "price": 2100,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 34,
+    "waist": 28
+   },
+   "M": {
+    "chest": 36,
+    "waist": 30
+   },
+   "L": {
+    "chest": 38,
+    "waist": 32
+   },
+   "XL": {
+    "chest": 41,
+    "waist": 35
+   }
+  },
+  "description": "Ankle length dress in dusty blue with three tiers.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "mustard-shirt",
+  "name": "Mustard Shirt",
+  "collection": "Shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 1190,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 34,
+    "waist": 28
+   },
+   "M": {
+    "chest": 36,
+    "waist": 30
+   },
+   "L": {
+    "chest": 38,
+    "waist": 32
+   },
+   "XL": {
+    "chest": 41,
+    "waist": 35
+   }
+  },
+  "description": "Mustard yellow shirt with rolled sleeves and dark buttons.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ },
+ {
+  "photo": "red-printed-t-shirt",
+  "name": "Red Printed T-shirt",
+  "collection": "T-shirts",
+  "category": "tops",
+  "photo_type": "flat-lay",
+  "price": 490,
+  "garment_type": null,
+  "size_chart": {
+   "S": {
+    "chest": 36
+   },
+   "M": {
+    "chest": 39
+   },
+   "L": {
+    "chest": 42
+   },
+   "XL": {
+    "chest": 45
+   },
+   "XXL": {
+    "chest": 48
+   }
+  },
+  "description": "Red cotton t-shirt with a small all-over print.",
+  "credit": {
+   "source": "Clothing dataset",
+   "author": "Alexey Grigorev and contributors",
+   "license": "CC0",
+   "link": "https://github.com/alexeygrigorev/clothing-dataset"
+  }
+ }
+]

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Darzi-AI Studio</title>
+<link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/app.css">
+<style>
+  body { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; }
+  main { width: min(400px, 100%); }
+  form, .box { display: flex; flex-direction: column; gap: 16px; margin-top: 22px; padding: 26px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); }
+  h1 { font-size: 34px; } p { color: var(--ink-soft); }
+  .btn { min-height: 46px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="display">Darzi-AI Studio</h1>
+  <div id="view" aria-live="polite"><p style="margin-top:14px">One moment</p></div>
+  <p style="margin-top:20px"><a href="/">See the shop</a></p>
+</main>
+<noscript><p>This page needs JavaScript turned on.</p></noscript>
+<script type="module" src="/static/js/login.js"></script>
+</body>
+</html>

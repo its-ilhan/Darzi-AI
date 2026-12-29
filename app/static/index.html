@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darzi-AI Studio</title>
+<meta name="description" content="See yourself in any piece of clothing before you buy it.">
+<link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#/studio" aria-label="Darzi-AI, go to the studio">
+      <span class="brand-mark" aria-hidden="true">Darzi<i></i>AI</span><span class="brand-sub" aria-hidden="true">Studio</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/studio" data-nav="studio"><svg data-icon="mirror"></svg><span>Studio</span></a>
+      <a href="#/catalogue" data-nav="catalogue"><svg data-icon="hanger"></svg><span>Catalogue</span></a>
+      <a href="#/history" data-nav="history"><svg data-icon="clock"></svg><span>History</span><span class="nav-badge" id="busy-badge" hidden></span></a>
+      <a href="#/people" data-nav="people"><svg data-icon="person"></svg><span>People</span></a>
+      <a href="#/settings" data-nav="settings"><svg data-icon="settings"></svg><span>Settings</span></a>
+    </nav>
+    <div class="shop-link"><a href="/">See the shop</a><button type="button" class="text-link" id="log-out">Log out</button></div>
+    <a class="model-status" href="#/settings" id="model-status" aria-live="polite">
+      <span class="dot"></span><span class="txt">Checking the model<span class="sub">One moment</span></span>
+    </a>
+  </aside>
+  <main class="main" id="view" tabindex="-1"></main>
+</div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">This app needs JavaScript turned on.</p></noscript>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

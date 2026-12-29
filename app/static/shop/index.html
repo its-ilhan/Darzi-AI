@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shutar Haat</title>
+<meta name="description" content="A demo clothing shop with Darzi-AI try-on and size advice.">
+<link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/shop/shop.css">
+</head>
+<body>
+<p class="demo-bar">This is a demo shop. Nothing here is for sale.</p>
+<header class="top">
+  <a class="logo" href="#/">Shutar Haat</a>
+  <form class="search" role="search"><input type="search" id="q" placeholder="Search, like red shirt" aria-label="Search the shop"></form>
+  <button type="button" class="bag" id="bag">Bag <span id="bag-n">0</span></button>
+</header>
+<nav class="sections" id="sections" aria-label="Shop sections"></nav>
+<main id="view" tabindex="-1"></main>
+<footer class="foot">
+  <div><b>Shutar Haat</b><p>A made-up shop that shows what Darzi-AI does on a real one.</p></div>
+  <div><a href="#/credits">Photo credits</a></div>
+</footer>
+<dialog id="bag-dlg" aria-label="Your bag"></dialog>
+<!-- This one line is what a clothing brand adds to its own website -->
+<script src="/static/widget/darzi.js" defer></script>
+<script type="module" src="/static/shop/shop.js"></script>
+</body>
+</html>
