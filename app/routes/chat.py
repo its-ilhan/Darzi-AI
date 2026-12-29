@@ -11,11 +11,12 @@ router = APIRouter(prefix="/api/chat", tags=["tailor chat"])
 PER_MINUTE = 20
 
 
-def make_gemini(request: Request, s: Services) -> Gemini | None:
+def make_gemini(request: Request, s: Services, backup: bool = False) -> Gemini | None:
     settings = s.settings.current()
-    if not settings.gemini_api_key:
+    model = settings.gemini_chat_backup if backup else settings.gemini_chat_model
+    if not settings.gemini_api_key or not model or (backup and model == settings.gemini_chat_model):
         return None
-    return Gemini(settings.gemini_api_key, settings.gemini_chat_model, settings.gemini_base_url,
+    return Gemini(settings.gemini_api_key, model, settings.gemini_base_url,
                   transport=getattr(request.app.state, "gemini_transport", None))     # tests use a pretend Google
 
 
@@ -28,12 +29,14 @@ async def chat(body: ChatRequest, request: Request, s: Services = Depends(servic
     request.app.state.chat_limit.use(request)
     if body.messages[-1].role != "user" or not body.messages[-1].text.strip():
         raise HTTPException(400, "Write a message first.")
-    gemini = make_gemini(request, s)
-    if gemini and not s.use_chat_ai():
-        gemini = None
+    models = [g for g in (make_gemini(request, s), make_gemini(request, s, backup=True)) if g]
+    if models and not s.use_chat_ai():
+        models = []
+    if not hasattr(request.app.state, "resting_models"):
+        request.app.state.resting_models = {}
     return await answer(s, [m.model_dump() for m in body.messages], item_id=body.item_id,
                         chest=_sane(body.chest, CHEST_RANGE), waist=_sane(body.waist, WAIST_RANGE),
-                        gemini=gemini)
+                        models=models, resting=request.app.state.resting_models)
 
 
 @router.get("/status", response_model=ChatStatus, summary="Is the AI behind the chat working?")

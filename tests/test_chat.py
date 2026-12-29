@@ -204,9 +204,10 @@ def test_when_gemini_fails_the_chat_still_answers(ai, turns, monkeypatch):
     import app.gemini
     async def no_wait(_): pass
     monkeypatch.setattr(app.gemini.asyncio, "sleep", no_wait)
-    c, google = ai(*turns)
+    c, google = ai(*turns * 3)                  # the backup model fails the same way
     r = ask(c, "red shirt")
-    assert r["mode"] == "basic" and r["notice"] and names(r)[0] == "Red Check Shirt" and not google.turns
+    assert r["mode"] == "basic" and r["notice"] and names(r)[0] == "Red Check Shirt"
+    assert len(google.turns) < len(turns) * 3
 
 
 def test_a_busy_gemini_gets_a_second_try(ai, monkeypatch):
@@ -260,6 +261,7 @@ def test_a_very_slow_gemini_is_not_waited_for(client, monkeypatch):
     import app.tailor
     import asyncio
     monkeypatch.setattr(app.tailor, "MAX_SECONDS", 0.1)
+    monkeypatch.setattr(app.tailor, "FIRST_MODEL_SECONDS", 0.1)
     client.put("/api/settings", json={"gemini_api_key": "k"})
 
     async def slow(request):
@@ -294,3 +296,41 @@ def test_gemini_hears_about_every_match_and_the_similar_ones(ai):
     out = google.requests[1]["contents"][-1]["parts"][0]["functionResponse"]["response"]
     assert [p["name"] for p in out["products"]] == ["Red Check Shirt"]
     assert [p["name"] for p in out["similar"]] == ["Red Printed T-shirt", "Maroon Polo Shirt"]
+
+
+# ------------------------------------------------------------------ the backup model
+def test_a_backup_model_takes_over_when_the_first_is_overloaded(make_client):
+    c, calls = make_client(gemini_api_key="k"), []
+
+    def google(r):
+        model = r.url.path.split("/")[-1].split(":")[0]
+        calls.append(model)
+        if model == "gemini-3.8-flash":
+            return httpx.Response(503, json={"error": {"message": "This model is currently experiencing high demand."}})
+        return httpx.Response(200, json={"candidates": [{"content": {"parts": [{"text": "hi"}]}}]})
+    c.app.state.gemini_transport = httpx.MockTransport(google)
+    ask = lambda: c.post("/api/shop/chat", json={"messages": [{"role": "user", "text": "hello"}]}).json()    # noqa: E731
+    first, second = ask(), ask()
+    assert (first["mode"], first["reply"], first["notice"]) == ("ai", "hi", None) and second["mode"] == "ai"
+    assert calls == ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite"]      # the next shopper doesn't wait
+
+
+def test_a_slow_first_model_is_given_up_on(make_client, monkeypatch):
+    import asyncio
+    from app import tailor
+    monkeypatch.setattr(tailor, "FIRST_MODEL_SECONDS", 0.1)
+    c = make_client(gemini_api_key="k")
+
+    async def google(r):
+        if "3.8" in r.url.path:
+            await asyncio.sleep(5)
+        return httpx.Response(200, json={"candidates": [{"content": {"parts": [{"text": "hi"}]}}]})
+    c.app.state.gemini_transport = httpx.MockTransport(google)
+    assert c.post("/api/shop/chat", json={"messages": [{"role": "user", "text": "hello"}]}).json()["mode"] == "ai"
+
+
+def test_a_wrong_key_is_not_tried_twice(make_client):
+    c, calls = make_client(gemini_api_key="k"), []
+    c.app.state.gemini_transport = httpx.MockTransport(lambda r: calls.append(1) or httpx.Response(403, json={}))
+    assert c.post("/api/shop/chat", json={"messages": [{"role": "user", "text": "hello"}]}).json()["mode"] == "basic"
+    assert len(calls) == 1

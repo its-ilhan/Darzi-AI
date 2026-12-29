@@ -17,6 +17,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PROVIDERS = ("kaggle", "gemini", "mock")
 RUNTIME_KEYS = ("provider", "model_server_url", "model_server_key", "gemini_api_key")
 DEFAULT_CHAT_MODEL = "gemini-3.8-flash"
+BACKUP_CHAT_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_IMAGE_MODEL = "gemini-nano-banana-3"
 
 
@@ -88,6 +89,7 @@ class Settings:
     allowed_sites: tuple[str, ...] = ()     # other websites that may use the try-on button
     gemini_api_key: str = ""                # for the tailor chat; empty = simple built-in replies
     gemini_chat_model: str = DEFAULT_CHAT_MODEL
+    gemini_chat_backup: str = BACKUP_CHAT_MODEL     # used while the first one is overloaded or out of quota
     gemini_image_model: str = DEFAULT_IMAGE_MODEL
     paid_pictures_per_day: int = 50         # stops surprise bills when a paid model is on
     studio_password: str = ""               # empty = chosen on screen the first time
@@ -118,6 +120,7 @@ class Settings:
             allowed_sites=_sites(os.getenv("ALLOWED_SITES", "")),
             gemini_api_key=clean_key(os.getenv("GEMINI_API_KEY", "")),
             gemini_chat_model=os.getenv("GEMINI_CHAT_MODEL", "").strip().removeprefix("models/") or DEFAULT_CHAT_MODEL,
+            gemini_chat_backup=os.getenv("GEMINI_CHAT_BACKUP", BACKUP_CHAT_MODEL).strip().removeprefix("models/"),
             gemini_image_model=os.getenv("GEMINI_IMAGE_MODEL", "").strip().removeprefix("models/") or DEFAULT_IMAGE_MODEL,
             paid_pictures_per_day=max(0, int(_number("PAID_PICTURES_PER_DAY", 50))),
             studio_password=os.getenv("STUDIO_PASSWORD", "").strip(),

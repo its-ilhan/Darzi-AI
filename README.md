@@ -84,7 +84,7 @@ flowchart LR
 ```
 - **Sizes don't come from AI.** Each fabric needs some room over the body: 0 inches for stretchy georgette, 2 for coarse khadi. The smallest size with enough room at the chest and waist wins. The same measurements always give the same answer, and the app can explain it.
 - **The chat works from the shop's own data.** Gemini gets four tools: search products, show products, recommend a size and look up garment notes. Product cards and sizes come from those tools, not from the model's memory.
-- **The chat always answers.** If Gemini is slow, out of quota or offline, simple rules answer from the same tools.
+- **The chat always answers.** If the main Gemini model is overloaded or out of quota, a lighter one takes over. If both fail, simple rules answer from the same tools.
 - **The widget lives in a shadow DOM**, so a shop's styles and Darzi's can't break each other.
 - **The model can be swapped.** Each one is a class in `app/providers/`. The screens stay the same.
 

@@ -8,6 +8,7 @@ import asyncio
 import json
 import logging
 import re
+import time
 
 from . import garments, products, sizing
 from .gemini import Gemini, GeminiError
@@ -18,6 +19,8 @@ MAX_ROUNDS = 6              # tool rounds per message
 MAX_TURNS = 16              # how much of the chat the model sees
 MAX_CARDS = 12              # also the most the chat request accepts per message
 FEW = 3                     # with fewer matches than this, similar things are offered too
+FIRST_MODEL_SECONDS = 20    # for the first model when a backup is ready
+REST_SECONDS = 600          # after it fails, the backup goes first for this long, so nobody else waits
 MAX_SECONDS = 60            # then a simple answer is better than more waiting
 
 SYSTEM = """You are Darzi, the friendly tailor who helps shoppers in an online clothing shop in Bangladesh.
@@ -304,18 +307,25 @@ def clean(text: str) -> str:
 
 
 async def answer(s: Services, messages: list[dict], item_id: str | None = None, chest: float | None = None,
-                 waist: float | None = None, gemini: Gemini | None = None) -> dict:
-    if gemini:
-        tailor = Tailor(s, item_id, chest, waist)
+                 waist: float | None = None, models: list[Gemini] | None = None, resting: dict | None = None) -> dict:
+    """models: tried in order. resting: when each model that failed may go first again."""
+    resting, notice = {} if resting is None else resting, None
+    models = sorted(models or [], key=lambda m: resting.get(m.model, 0) > time.monotonic())     # resting ones go last
+    for n, gemini in enumerate(models):
+        last = n == len(models) - 1
+        gemini.retry_busy = last
+        tailor = Tailor(s, item_id, chest, waist)       # a fresh start, so nothing half-done from another model is left
         try:
-            return tailor.result(await asyncio.wait_for(tailor.ask_gemini(gemini, messages), MAX_SECONDS), "ai")
+            return tailor.result(await asyncio.wait_for(tailor.ask_gemini(gemini, messages),
+                                                        MAX_SECONDS if last else FIRST_MODEL_SECONDS), "ai")
         except (GeminiError, asyncio.TimeoutError) as e:
             if not isinstance(e, GeminiError):
                 e = GeminiError("network", "Gemini took too long.")
-            log.warning("Gemini couldn't answer (%s): %s", e.kind, e)
+            log.warning("%s couldn't answer (%s): %s", gemini.model, e.kind, e)
             notice = ("I can't answer that one, but I'm happy to help with clothes." if e.kind == "blocked"
                       else "The AI isn't available right now, so this is a simple answer.")
-    else:
-        notice = None
+            if e.kind in ("key", "blocked"):
+                break                                   # another model would say the same
+            resting[gemini.model] = time.monotonic() + REST_SECONDS
     tailor = Tailor(s, item_id, chest, waist)
     return tailor.result(tailor.basic(messages), "basic", notice)

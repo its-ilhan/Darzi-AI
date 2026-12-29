@@ -40,9 +40,10 @@ def _raise_for(r: httpx.Response, model: str) -> None:
 
 class Gemini:
     def __init__(self, key: str, model: str, base_url: str = BASE_URL, timeout: float = 40,
-                 transport: httpx.AsyncBaseTransport | None = None):
+                 transport: httpx.AsyncBaseTransport | None = None, retry_busy: bool = True):
         self.key, self.model = key, model
         self.base_url, self.timeout, self.transport = base_url.rstrip("/"), timeout, transport
+        self.retry_busy = retry_busy        # off when another model is ready to answer instead
 
     def _client(self) -> httpx.AsyncClient:
         return httpx.AsyncClient(base_url=self.base_url, headers={"x-goog-api-key": self.key},
@@ -60,7 +61,7 @@ class Gemini:
                     await asyncio.sleep(0.5)
                     continue
                 raise GeminiError("network", "Couldn't reach Google. Check the internet connection.")
-            if r.status_code in (500, 502, 503, 504) and attempt == 1:
+            if r.status_code in (500, 502, 503, 504) and attempt == 1 and self.retry_busy:
                 await asyncio.sleep(1)
                 continue
             _raise_for(r, self.model)

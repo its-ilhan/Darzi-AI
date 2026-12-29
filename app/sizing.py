@@ -25,6 +25,10 @@ class Fit:
     ease_waist: float | None = DEFAULT_EASE      # None: the waist doesn't decide the size
 
 
+def _inches(x: float) -> str:
+    return f"{_n(x)} inch" + ("" if _n(x) == "1" else "es")
+
+
 def _n(x: float) -> str:
     return f"{round(x, 1):g}"
 
@@ -111,11 +115,11 @@ def recommend(chest, waist=None, *, garment: dict | None = None, chart: dict | N
         size = pick["size"]
         status = "loose" if pick["verdict"] == "loose" else "good"
         reasons.append(f"Size {size} is made for a {_n(pick['chest'])} inch chest. Yours is {_n(chest)}, so you get "
-                       + (f"{_n(pick['room_chest'])} inches of room." if pick["room_chest"] else "an exact match."))
+                       + (f"{_inches(pick['room_chest'])} of room." if pick["room_chest"] else "an exact match."))
         if pick is not by_chest and by_chest is not None:
             reasons.append(f"By chest alone you'd be {by_chest['size']}, but your waist needs {size}.")
         elif pick["room_waist"] is not None:
-            reasons.append(f"At the waist you get {_n(pick['room_waist'])} inches of room.")
+            reasons.append(f"At the waist you get {_inches(pick['room_waist'])} of room.")
         if status == "loose":
             reasons.append("Even the closest size will sit loose on you. A tailor can take it in.")
     if info.get("why"):
