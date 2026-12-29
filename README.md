@@ -7,6 +7,9 @@
 
 **See clothes on yourself before you buy them, and know which size to get.**
 
+### [Try the live demo](https://darzi-ai.onrender.com)
+It runs on a free server that sleeps when nobody visits, so the first visit can take about a minute. The try-on there uses the test model, which only pastes the clothes on.
+
 Darzi-AI adds three things to a clothing website:
 
 - **Try it on**: the shopper adds a photo and sees themselves wearing the item.
@@ -15,7 +18,7 @@ Darzi-AI adds three things to a clothing website:
 
 This repository includes a demo shop, Shutar Haat, that shows all three.
 
-![The demo shop](docs/shop.jpg)
+[![The demo shop](docs/shop.jpg)](https://darzi-ai.onrender.com)
 
 | Ask Darzi | Find my size |
 |---|---|
